@@ -1,0 +1,13 @@
+{
+    "mysql": {
+        "host": "127.0.0.1",
+        "port": 3306,
+        "user": "chat_app",
+        "password": "CHANGE_ME",
+        "database": "chat"
+    },
+    "redis": {
+        "host": "127.0.0.1",
+        "port": 6379
+    }
+}
